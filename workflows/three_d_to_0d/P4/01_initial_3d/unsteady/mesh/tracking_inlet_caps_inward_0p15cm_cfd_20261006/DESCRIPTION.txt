@@ -1,0 +1,2 @@
+Flux-evaluation inlet caps for Patient 4 CFD particle tracking.
+Each original cap was shifted 0.15 cm inward along its domain-facing plane normal because the original cap planes had zero overlap with the resampled VTI valid mask.

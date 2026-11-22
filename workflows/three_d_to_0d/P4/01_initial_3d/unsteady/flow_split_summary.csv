@@ -1,0 +1,2 @@
+n_frames,mean_total_inlet_inward_flow_ml_s,mean_lpa_outward_flow_ml_s,mean_rpa_outward_flow_ml_s,mean_total_outlet_outward_flow_ml_s,mean_lpa_outward_fraction,mean_rpa_outward_fraction,mean_outlet_minus_inlet_ml_s
+30,52.90999076345132,27.53827831893798,29.464175085839084,57.00245340477706,0.484425237834336,0.5155747621656641,4.092462641325749

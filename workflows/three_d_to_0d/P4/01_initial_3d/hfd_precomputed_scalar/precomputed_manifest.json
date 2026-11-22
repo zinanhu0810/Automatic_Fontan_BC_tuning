@@ -1,0 +1,208 @@
+{
+  "source_case": "/Users/zinanhu/Desktop/Automatic_Fontan_Tuning/P4_BC_tuning_pipeline/01_initial_3d/unsteady",
+  "source_result_directory": "/Users/zinanhu/Desktop/Automatic_Fontan_Tuning/P4_BC_tuning_pipeline/01_initial_3d/unsteady/48-procs",
+  "source_steps": [
+    4000,
+    4050,
+    4100,
+    4150,
+    4200,
+    4250,
+    4300,
+    4350,
+    4400,
+    4450,
+    4500,
+    4550,
+    4600,
+    4650,
+    4700,
+    4750,
+    4800,
+    4850,
+    4900,
+    4950
+  ],
+  "excluded_periodic_endpoint": 5000,
+  "number_of_velocity_frames": 20,
+  "cfd_time_step_s": 0.001,
+  "source_save_increment": 50,
+  "precomputed_and_scalar_time_step_s": 0.05,
+  "period_s": 1.0,
+  "scalar_cycles": 10,
+  "scalar_steps": 200,
+  "number_of_points": 295363,
+  "number_of_cells": 1738781,
+  "stored_velocity_type": "Float32",
+  "hepatic_inlets_concentration_1": [
+    "cap_HV_L",
+    "cap_HV_M",
+    "cap_HV_R"
+  ],
+  "nonhepatic_inlets_concentration_0": [
+    "cap_Fontan",
+    "cap_SVC"
+  ],
+  "lpa_outlets": [
+    "cap_LPA_1",
+    "cap_LPA_2",
+    "cap_LPA_3",
+    "cap_LPA_4",
+    "cap_LPA_5",
+    "cap_LPA_6",
+    "cap_LPA_7",
+    "cap_PA_main"
+  ],
+  "rpa_outlets": [
+    "cap_RPA_1",
+    "cap_RPA_2",
+    "cap_RPA_3",
+    "cap_RPA_4",
+    "cap_RPA_5",
+    "cap_RPA_6",
+    "cap_RPA_7",
+    "cap_PA_main_2"
+  ],
+  "frames": [
+    {
+      "array": "Velocity_000",
+      "source_step": 4000,
+      "source_time_s": 4.0,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 52.625362396240234
+    },
+    {
+      "array": "Velocity_001",
+      "source_step": 4050,
+      "source_time_s": 4.05,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 48.15913009643555
+    },
+    {
+      "array": "Velocity_002",
+      "source_step": 4100,
+      "source_time_s": 4.1,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 52.59683609008789
+    },
+    {
+      "array": "Velocity_003",
+      "source_step": 4150,
+      "source_time_s": 4.15,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 48.95296859741211
+    },
+    {
+      "array": "Velocity_004",
+      "source_step": 4200,
+      "source_time_s": 4.2,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 47.241790771484375
+    },
+    {
+      "array": "Velocity_005",
+      "source_step": 4250,
+      "source_time_s": 4.25,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 46.36858367919922
+    },
+    {
+      "array": "Velocity_006",
+      "source_step": 4300,
+      "source_time_s": 4.3,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 50.38575744628906
+    },
+    {
+      "array": "Velocity_007",
+      "source_step": 4350,
+      "source_time_s": 4.3500000000000005,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 48.748924255371094
+    },
+    {
+      "array": "Velocity_008",
+      "source_step": 4400,
+      "source_time_s": 4.4,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 47.27085876464844
+    },
+    {
+      "array": "Velocity_009",
+      "source_step": 4450,
+      "source_time_s": 4.45,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 45.658939361572266
+    },
+    {
+      "array": "Velocity_010",
+      "source_step": 4500,
+      "source_time_s": 4.5,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 40.81480026245117
+    },
+    {
+      "array": "Velocity_011",
+      "source_step": 4550,
+      "source_time_s": 4.55,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 38.71353530883789
+    },
+    {
+      "array": "Velocity_012",
+      "source_step": 4600,
+      "source_time_s": 4.6000000000000005,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 38.12869644165039
+    },
+    {
+      "array": "Velocity_013",
+      "source_step": 4650,
+      "source_time_s": 4.65,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 39.80699920654297
+    },
+    {
+      "array": "Velocity_014",
+      "source_step": 4700,
+      "source_time_s": 4.7,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 40.63043212890625
+    },
+    {
+      "array": "Velocity_015",
+      "source_step": 4750,
+      "source_time_s": 4.75,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 57.55794143676758
+    },
+    {
+      "array": "Velocity_016",
+      "source_step": 4800,
+      "source_time_s": 4.8,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 58.54892349243164
+    },
+    {
+      "array": "Velocity_017",
+      "source_step": 4850,
+      "source_time_s": 4.8500000000000005,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 60.44078063964844
+    },
+    {
+      "array": "Velocity_018",
+      "source_step": 4900,
+      "source_time_s": 4.9,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 61.384117126464844
+    },
+    {
+      "array": "Velocity_019",
+      "source_step": 4950,
+      "source_time_s": 4.95,
+      "speed_min_cm_s": 0.0,
+      "speed_max_cm_s": 57.58633041381836
+    }
+  ]
+}

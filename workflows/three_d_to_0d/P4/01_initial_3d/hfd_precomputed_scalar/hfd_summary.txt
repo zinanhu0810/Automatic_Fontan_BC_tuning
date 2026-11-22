@@ -1,0 +1,7 @@
+Saved frames: 20
+Cycle-integrated LPA HFD: 51.42434353%
+Cycle-integrated RPA HFD: 48.57565647%
+Mean instantaneous LPA HFD: 51.74686478%
+Mean instantaneous RPA HFD: 48.25313522%
+Mean LPA flow: 26.78960762 mL/s
+Mean RPA flow: 26.10951433 mL/s

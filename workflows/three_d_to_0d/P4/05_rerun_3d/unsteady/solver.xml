@@ -1,0 +1,488 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svMultiPhysicsFile version="0.1">
+  <GeneralSimulationParameters>
+    <Continue_previous_simulation>false</Continue_previous_simulation>
+    <Number_of_spatial_dimensions>3</Number_of_spatial_dimensions>
+    <Number_of_time_steps>4000</Number_of_time_steps>
+    <Time_step_size>0.001</Time_step_size>
+    <Spectral_radius_of_infinite_time_step>0.50</Spectral_radius_of_infinite_time_step>
+    <Searched_file_name_to_trigger_stop>STOP_SIM</Searched_file_name_to_trigger_stop>
+    <Save_results_to_VTK_format>1</Save_results_to_VTK_format>
+    <Name_prefix_of_saved_VTK_files>result</Name_prefix_of_saved_VTK_files>
+    <Increment_in_saving_VTK_files>50</Increment_in_saving_VTK_files>
+    <Start_saving_after_time_step>3000</Start_saving_after_time_step>
+    <Increment_in_saving_restart_files>1000</Increment_in_saving_restart_files>
+    <Convert_BIN_to_VTK_format>0</Convert_BIN_to_VTK_format>
+    <Verbose>1</Verbose>
+    <Warning>0</Warning>
+    <Debug>0</Debug>
+  </GeneralSimulationParameters>
+  <Add_mesh name="msh">
+    <Mesh_file_path>mesh/mesh-complete.mesh.vtu</Mesh_file_path>
+    <Add_face name="cap_Fontan">
+      <Face_file_path>mesh/mesh-surfaces/cap_Fontan.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_HV_L">
+      <Face_file_path>mesh/mesh-surfaces/cap_HV_L.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_HV_M">
+      <Face_file_path>mesh/mesh-surfaces/cap_HV_M.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_HV_R">
+      <Face_file_path>mesh/mesh-surfaces/cap_HV_R.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_LPA_1">
+      <Face_file_path>mesh/mesh-surfaces/cap_LPA_1.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_LPA_2">
+      <Face_file_path>mesh/mesh-surfaces/cap_LPA_2.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_LPA_3">
+      <Face_file_path>mesh/mesh-surfaces/cap_LPA_3.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_LPA_4">
+      <Face_file_path>mesh/mesh-surfaces/cap_LPA_4.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_LPA_5">
+      <Face_file_path>mesh/mesh-surfaces/cap_LPA_5.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_LPA_6">
+      <Face_file_path>mesh/mesh-surfaces/cap_LPA_6.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_LPA_7">
+      <Face_file_path>mesh/mesh-surfaces/cap_LPA_7.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_PA_main">
+      <Face_file_path>mesh/mesh-surfaces/cap_PA_main.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_PA_main_2">
+      <Face_file_path>mesh/mesh-surfaces/cap_PA_main_2.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_RPA_1">
+      <Face_file_path>mesh/mesh-surfaces/cap_RPA_1.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_RPA_2">
+      <Face_file_path>mesh/mesh-surfaces/cap_RPA_2.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_RPA_3">
+      <Face_file_path>mesh/mesh-surfaces/cap_RPA_3.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_RPA_4">
+      <Face_file_path>mesh/mesh-surfaces/cap_RPA_4.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_RPA_5">
+      <Face_file_path>mesh/mesh-surfaces/cap_RPA_5.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_RPA_6">
+      <Face_file_path>mesh/mesh-surfaces/cap_RPA_6.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_RPA_7">
+      <Face_file_path>mesh/mesh-surfaces/cap_RPA_7.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="cap_SVC">
+      <Face_file_path>mesh/mesh-surfaces/cap_SVC.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_0">
+      <Face_file_path>mesh/walls_combined_connected_region_0.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_1">
+      <Face_file_path>mesh/walls_combined_connected_region_1.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_10">
+      <Face_file_path>mesh/walls_combined_connected_region_10.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_11">
+      <Face_file_path>mesh/walls_combined_connected_region_11.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_12">
+      <Face_file_path>mesh/walls_combined_connected_region_12.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_13">
+      <Face_file_path>mesh/walls_combined_connected_region_13.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_14">
+      <Face_file_path>mesh/walls_combined_connected_region_14.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_15">
+      <Face_file_path>mesh/walls_combined_connected_region_15.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_16">
+      <Face_file_path>mesh/walls_combined_connected_region_16.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_17">
+      <Face_file_path>mesh/walls_combined_connected_region_17.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_18">
+      <Face_file_path>mesh/walls_combined_connected_region_18.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_2">
+      <Face_file_path>mesh/walls_combined_connected_region_2.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_3">
+      <Face_file_path>mesh/walls_combined_connected_region_3.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_4">
+      <Face_file_path>mesh/walls_combined_connected_region_4.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_5">
+      <Face_file_path>mesh/walls_combined_connected_region_5.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_6">
+      <Face_file_path>mesh/walls_combined_connected_region_6.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_7">
+      <Face_file_path>mesh/walls_combined_connected_region_7.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_8">
+      <Face_file_path>mesh/walls_combined_connected_region_8.vtp</Face_file_path>
+    </Add_face>
+    <Add_face name="walls_combined_connected_region_9">
+      <Face_file_path>mesh/walls_combined_connected_region_9.vtp</Face_file_path>
+    </Add_face>
+  </Add_mesh>
+  <Add_equation type="fluid">
+    <Coupled>true</Coupled>
+    <Min_iterations>2</Min_iterations>
+    <Max_iterations>7</Max_iterations>
+    <Tolerance>1e-4</Tolerance>
+    <Backflow_stabilization_coefficient>0.2</Backflow_stabilization_coefficient>
+    <Density>1.06</Density>
+    <Viscosity model="Constant">
+      <Value>0.04</Value>
+    </Viscosity>
+    <Output type="Spatial">
+      <Velocity>true</Velocity>
+      <Pressure>true</Pressure>
+      <Traction>true</Traction>
+      <Vorticity>true</Vorticity>
+      <Divergence>true</Divergence>
+      <WSS>true</WSS>
+    </Output>
+    <Output type="B_INT">
+      <Pressure>true</Pressure>
+      <Velocity>true</Velocity>
+    </Output>
+    <Output type="V_INT">
+      <Pressure>true</Pressure>
+    </Output>
+    <LS type="NS">
+      <Linear_algebra type="fsils">
+        <Preconditioner>fsils</Preconditioner>
+      </Linear_algebra>
+      <Max_iterations>10</Max_iterations>
+      <NS_GM_max_iterations>200</NS_GM_max_iterations>
+      <NS_CG_max_iterations>500</NS_CG_max_iterations>
+      <Tolerance>0.4</Tolerance>
+      <NS_GM_tolerance>0.01</NS_GM_tolerance>
+      <NS_CG_tolerance>0.2</NS_CG_tolerance>
+      <Absolute_tolerance>1e-17</Absolute_tolerance>
+      <Krylov_space_dimension>300</Krylov_space_dimension>
+    </LS>
+    <Add_BC name="cap_LPA_1">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>1691.24145813</Distal_resistance>
+        <Proximal_resistance>169.124145813</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>11358.5450338</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_LPA_2">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>3604.67979015</Distal_resistance>
+        <Proximal_resistance>360.467979015</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10632.8954048</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_LPA_3">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>2501.18291029</Distal_resistance>
+        <Proximal_resistance>250.118291029</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10945.3567868</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_LPA_4">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>4503.34575633</Distal_resistance>
+        <Proximal_resistance>450.334575633</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10484.016673</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_LPA_5">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>3859.37438579</Distal_resistance>
+        <Proximal_resistance>385.937438579</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10584.0026023</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_LPA_6">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>3339.84730785</Distal_resistance>
+        <Proximal_resistance>333.984730785</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10691.057023</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_LPA_7">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>3242.16678689</Distal_resistance>
+        <Proximal_resistance>324.216678689</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10714.696941</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_PA_main">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>2325.3789201</Distal_resistance>
+        <Proximal_resistance>232.53789201</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>11017.4516005</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_PA_main_2">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>4322.19549801</Distal_resistance>
+        <Proximal_resistance>432.219549801</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10509.2362574</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_RPA_1">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>1756.31432083</Distal_resistance>
+        <Proximal_resistance>175.631432083</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>11316.7762291</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_RPA_2">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>3263.75282664</Distal_resistance>
+        <Proximal_resistance>326.375282664</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10709.3625377</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_RPA_3">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>3848.6001755</Distal_resistance>
+        <Proximal_resistance>384.86001755</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10585.947232</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_RPA_4">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>4064.18799152</Distal_resistance>
+        <Proximal_resistance>406.418799152</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10548.9035507</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_RPA_5">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>3986.16494863</Distal_resistance>
+        <Proximal_resistance>398.616494863</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10561.8689587</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_RPA_6">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>1825.18393698</Distal_resistance>
+        <Proximal_resistance>182.518393698</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>11274.3824796</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_RPA_7">
+      <Type>Neu</Type>
+      <Time_dependence>RCR</Time_dependence>
+      <RCR_values>
+        <Capacitance>0.00015</Capacitance>
+        <Distal_resistance>6704.09794807</Distal_resistance>
+        <Proximal_resistance>670.409794807</Proximal_resistance>
+        <Distal_pressure>0</Distal_pressure>
+        <Initial_pressure>10285.5263177</Initial_pressure>
+      </RCR_values>
+    </Add_BC>
+    <Add_BC name="cap_Fontan">
+      <Type>Dir</Type>
+      <Time_dependence>Unsteady</Time_dependence>
+      <Temporal_values_file_path>Fontan.flow</Temporal_values_file_path>
+      <Profile>Parabolic</Profile>
+      <Impose_flux>true</Impose_flux>
+    </Add_BC>
+    <Add_BC name="cap_HV_L">
+      <Type>Dir</Type>
+      <Time_dependence>Unsteady</Time_dependence>
+      <Temporal_values_file_path>HV_L.flow</Temporal_values_file_path>
+      <Profile>Parabolic</Profile>
+      <Impose_flux>true</Impose_flux>
+    </Add_BC>
+    <Add_BC name="cap_HV_M">
+      <Type>Dir</Type>
+      <Time_dependence>Unsteady</Time_dependence>
+      <Temporal_values_file_path>HV_M.flow</Temporal_values_file_path>
+      <Profile>Parabolic</Profile>
+      <Impose_flux>true</Impose_flux>
+    </Add_BC>
+    <Add_BC name="cap_HV_R">
+      <Type>Dir</Type>
+      <Time_dependence>Unsteady</Time_dependence>
+      <Temporal_values_file_path>HV_R.flow</Temporal_values_file_path>
+      <Profile>Parabolic</Profile>
+      <Impose_flux>true</Impose_flux>
+    </Add_BC>
+    <Add_BC name="cap_SVC">
+      <Type>Dir</Type>
+      <Time_dependence>Unsteady</Time_dependence>
+      <Temporal_values_file_path>SVC.flow</Temporal_values_file_path>
+      <Profile>Parabolic</Profile>
+      <Impose_flux>true</Impose_flux>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_0">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_1">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_10">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_11">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_12">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_13">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_14">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_15">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_16">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_17">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_18">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_2">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_3">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_4">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_5">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_6">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_7">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_8">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+    <Add_BC name="walls_combined_connected_region_9">
+      <Type>Dir</Type>
+      <Time_dependence>Steady</Time_dependence>
+      <Value>0.0</Value>
+    </Add_BC>
+  </Add_equation>
+</svMultiPhysicsFile>

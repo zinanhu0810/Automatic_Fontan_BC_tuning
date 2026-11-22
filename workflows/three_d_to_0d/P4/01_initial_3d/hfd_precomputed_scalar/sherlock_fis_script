@@ -1,0 +1,25 @@
+#!/bin/bash
+#SBATCH --job-name=P4_HFD_scalar
+#SBATCH --partition=amarsden
+#SBATCH --output=test.o%j
+#SBATCH --error=test.e%j
+#SBATCH --time=08:00:00
+#SBATCH --qos=normal
+#SBATCH --nodes=1
+#SBATCH --mem=32GB
+#SBATCH --ntasks-per-node=24
+#SBATCH --mail-user=zinanhu@stanford.edu
+#SBATCH --mail-type=begin
+#SBATCH --mail-type=end
+
+module --force purge
+module load devel math imkl/2019 cuda/10.2.89 openmpi/4.0.3 hdf5/1.10.6
+module load gcc/12.4.0 freetype/2.8.1 libxml2/2.9.4 libxkbcommon/0.9.1
+module load libfabric/1.9.1 ucx/1.8.1 system szip/2.1.1 cmake/3.24.2
+module load libpng/1.2.57 fontconfig/2.12.4 llvm/4.0.0 x11/7.7 zlib/1.2.11
+
+export LD_LIBRARY_PATH=/home/groups/amarsden/lib-perigee/VTK-7.1.1-shared/lib:$LD_LIBRARY_PATH
+export PATH=$PATH:$HOME/.local/bin:$HOME/bin
+export VTK_DIR=/home/groups/amarsden/lib-perigee/VTK-7.1.1-shared
+
+srun /home/users/zinanhu/svMultiPhysics/build/svMultiPhysics-build/bin/svmultiphysics solver.xml
