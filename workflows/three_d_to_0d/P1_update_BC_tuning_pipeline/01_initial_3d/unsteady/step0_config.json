@@ -1,0 +1,34 @@
+{
+  "case_name": "P1_update",
+  "mesh": {
+    "directory": "mesh",
+    "volume_file": "mesh-complete.mesh.vtu",
+    "surface_directory": "mesh-surfaces",
+    "cap_info_file": "cap_info.txt"
+  },
+  "inlets": [
+    {"name": "cap_Fontan", "flow_file": "cap_Fontan.flow"},
+    {"name": "cap_HV_L", "flow_file": "cap_HV_L.flow"},
+    {"name": "cap_HV_ML", "flow_file": "cap_HV_ML.flow"},
+    {"name": "cap_HV_MR", "flow_file": "cap_HV_MR.flow"},
+    {"name": "cap_HV_R", "flow_file": "cap_HV_R.flow"},
+    {"name": "cap_SVC_L", "flow_file": "cap_SVC_L.flow"},
+    {"name": "cap_SVC_R", "flow_file": "cap_SVC_R.flow"}
+  ],
+  "outlets": {
+    "lpa": ["cap_LPA_1", "cap_LPA_2", "cap_LPA_3", "cap_LPA_4", "cap_LPA_6", "cap_LPA_8", "cap_PA_main_2"],
+    "rpa": ["cap_PA_main", "cap_RPA_1", "cap_RPA_2", "cap_RPA_3", "cap_RPA_4", "cap_RPA_5", "cap_RPA_6", "cap_RPA_7"]
+  },
+  "targets": {
+    "mean_fontan_pressure_mmhg": 11.0,
+    "lpa_fraction_percent": 48.21
+  },
+  "metrics": {"fontan_pressure_face": "cap_Fontan"},
+  "simulation": {
+    "cardiac_period_s": 1.0,
+    "time_step_s": 0.0006451613,
+    "steps_per_cycle": 1550,
+    "number_of_cycles": 3
+  },
+  "rcr": {"capacitance_s": 0.00015, "proximal_resistance_fraction": 0.0909090909}
+}

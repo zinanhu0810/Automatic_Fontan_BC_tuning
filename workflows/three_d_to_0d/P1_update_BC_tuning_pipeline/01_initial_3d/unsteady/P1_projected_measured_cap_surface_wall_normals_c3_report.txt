@@ -1,0 +1,7 @@
+Patient 1 projected measured-cap surface wall-normal c3 simulation files
+Velocity series: /Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_1/pipeline_vel_c3_truncated_centered_measured_cap_hodge_20260902/projected_measured_cap_surface_wall_normals/measured_flow/velocity_*_masked_inside.vtu
+Mesh source: /Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_1/P1_Project_Folder/mesh
+Frames: 30
+Mean total inlet inward flow: 49.877679 ml/s
+Mean LPA/RPA outward split: 18.318691% / 81.681309%
+Native cap vectors were used for integration; physiological files flip whole caps by role when needed.
