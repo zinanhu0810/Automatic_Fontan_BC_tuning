@@ -1,0 +1,34 @@
+Case: P05
+Mean Fontan pressure target: 10.0 mmHg
+Pulmonary flow split target: LPA 44.83%, RPA 55.17%
+Clinical acceptance: each mean pressure/flow within 5% relative error of its target.
+Convergence: last-cycle mean Fontan pressure change smaller than 0.1 mmHg.
+
+Cardiac period: 1.052631579 s
+Time step: 0.001052631579 s
+Steps per cycle: 1000
+Number of cycles: 12 (12000 time steps; retained from the supplied XML)
+
+LPA outlets: cap_LPA_1-7 and cap_main_PA_2
+RPA outlets: cap_RPA_1-6 and cap_main_PA
+Fontan pressure measurement face: cap_Fontan
+
+Mean prescribed total inflow: 53.5127689072 mL/s
+Reference LPA flow: 23.9897743011 mL/s
+Reference RPA flow: 29.5229946061 mL/s
+These reference flows use prescribed inflow; postprocessing evaluates split-derived
+flow targets using the simulated mean total pulmonary outflow.
+
+Outlet BCs: initialized RCR, area-weighted resistance allocation within each lung.
+Rp = R/11; Rd = 10R/11; C = 0.00015 cm^5/dyn at each outlet; Pd = 0 dyn/cm^2.
+RCR initial capacitor pressures use the phase-aware periodic inflow estimate.
+The target pressure is used as the analytical outlet pressure drop; CFD geometric
+losses can make the simulated Fontan pressure differ from this initial estimate.
+
+Original cap_*.flow files are preserved. The XML references cap_*_physical.flow:
+the original flow sign is reversed for svMultiPhysics inward flux, and time is
+rescaled from 1.0526 s to 1.052631579 s to match the supplied timestep exactly.
+The supplied scalar-transport equation and all wall faces are retained.
+
+step0_config.json records mesh/BC/target inputs for the pipeline. The generic
+generate_xml.py emits fluid-only XML; it does not preserve the scalar equation.

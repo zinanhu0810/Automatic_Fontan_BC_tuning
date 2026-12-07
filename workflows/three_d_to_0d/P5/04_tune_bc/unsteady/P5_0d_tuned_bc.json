@@ -1,0 +1,1083 @@
+{
+  "boundary_conditions": [
+    {
+      "bc_name": "FLOW_cap_Fontan",
+      "bc_type": "FLOW",
+      "bc_values": {
+        "t": [
+          0.0,
+          0.0351010530333,
+          0.0702021060667,
+          0.1053031591,
+          0.140404212133,
+          0.175405262167,
+          0.2105063152,
+          0.245607368233,
+          0.280708421267,
+          0.3158094743,
+          0.350910527333,
+          0.386011580367,
+          0.4211126334,
+          0.456113683433,
+          0.491214736467,
+          0.5263157895,
+          0.561416842533,
+          0.596517895567,
+          0.6316189486,
+          0.666720001633,
+          0.701821054667,
+          0.7368221047,
+          0.771923157733,
+          0.807024210767,
+          0.8421252638,
+          0.877226316833,
+          0.912327369867,
+          0.9474284229,
+          0.982529475933,
+          1.01753052597,
+          1.052631579
+        ],
+        "Q": [
+          25.5016501689,
+          24.182317884,
+          23.1975666667,
+          23.0030313782,
+          21.6113812583,
+          21.2495057027,
+          20.5991667701,
+          22.2495655233,
+          22.804256307,
+          23.7912116817,
+          24.7757983593,
+          24.4749365937,
+          25.1897105272,
+          24.8051996678,
+          23.944864081,
+          23.3394920527,
+          21.5723700779,
+          21.8564997999,
+          22.2169238876,
+          22.749406643,
+          23.1861186098,
+          23.3472595836,
+          23.3972515861,
+          24.8899329353,
+          24.8053923137,
+          24.5166274717,
+          25.9234422007,
+          26.9630356443,
+          26.7401359189,
+          26.3595071399,
+          25.5016501689
+        ]
+      }
+    },
+    {
+      "bc_name": "FLOW_cap_HV_L",
+      "bc_type": "FLOW",
+      "bc_values": {
+        "t": [
+          0.0,
+          0.0351010530333,
+          0.0702021060667,
+          0.1053031591,
+          0.140404212133,
+          0.175405262167,
+          0.2105063152,
+          0.245607368233,
+          0.280708421267,
+          0.3158094743,
+          0.350910527333,
+          0.386011580367,
+          0.4211126334,
+          0.456113683433,
+          0.491214736467,
+          0.5263157895,
+          0.561416842533,
+          0.596517895567,
+          0.6316189486,
+          0.666720001633,
+          0.701821054667,
+          0.7368221047,
+          0.771923157733,
+          0.807024210767,
+          0.8421252638,
+          0.877226316833,
+          0.912327369867,
+          0.9474284229,
+          0.982529475933,
+          1.01753052597,
+          1.052631579
+        ],
+        "Q": [
+          -2.5217889276,
+          -2.2737917578,
+          -1.6712027325,
+          -0.3314607248,
+          -0.2116782939,
+          -1.1034727191,
+          -2.1661583053,
+          -2.6316554631,
+          -2.7856186407,
+          -2.857694219,
+          -2.7069266649,
+          -1.7576474324,
+          -1.8693420839,
+          -1.6510776817,
+          -1.5290752446,
+          0.000412647,
+          -0.1816366764,
+          -1.9125422199,
+          -2.2269557842,
+          -2.1684007596,
+          -2.513458495,
+          -2.8480886363,
+          -3.4217820339,
+          -3.7951524974,
+          -4.0796425938,
+          -4.2876721523,
+          -4.191949716,
+          -4.4059313644,
+          -4.2292200234,
+          -4.2032769936,
+          -2.5217889276
+        ]
+      }
+    },
+    {
+      "bc_name": "FLOW_cap_HV_R",
+      "bc_type": "FLOW",
+      "bc_values": {
+        "t": [
+          0.0,
+          0.0351010530333,
+          0.0702021060667,
+          0.1053031591,
+          0.140404212133,
+          0.175405262167,
+          0.2105063152,
+          0.245607368233,
+          0.280708421267,
+          0.3158094743,
+          0.350910527333,
+          0.386011580367,
+          0.4211126334,
+          0.456113683433,
+          0.491214736467,
+          0.5263157895,
+          0.561416842533,
+          0.596517895567,
+          0.6316189486,
+          0.666720001633,
+          0.701821054667,
+          0.7368221047,
+          0.771923157733,
+          0.807024210767,
+          0.8421252638,
+          0.877226316833,
+          0.912327369867,
+          0.9474284229,
+          0.982529475933,
+          1.01753052597,
+          1.052631579
+        ],
+        "Q": [
+          -0.807696945,
+          -0.9438477918,
+          -1.1196560042,
+          -1.1333311469,
+          -0.793422698,
+          -0.5931914146,
+          -0.5741993948,
+          -0.578549313,
+          0.8065701536,
+          0.7083370979,
+          -0.1416798959,
+          0.0085443223,
+          -0.461740244,
+          -0.5399708628,
+          0.1158449878,
+          0.1795970254,
+          0.065737514,
+          -0.8140646395,
+          -1.1441423963,
+          -1.5266992513,
+          -2.6723072818,
+          -2.3150141532,
+          -2.5797912579,
+          -3.2927745646,
+          -2.6298206868,
+          -1.8929631312,
+          -1.2565373779,
+          -1.5247070691,
+          -1.4877522923,
+          -0.7100894475,
+          -0.807696945
+        ]
+      }
+    },
+    {
+      "bc_name": "RCR_cap_LPA_1",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 204.81654285961733,
+        "C": 0.00015,
+        "Rd": 2048.1654285961736,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_LPA_2",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 449.1217190605572,
+        "C": 0.00015,
+        "Rd": 4491.217190605572,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_LPA_3",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 354.36391584851367,
+        "C": 0.00015,
+        "Rd": 3543.639158485137,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_LPA_4",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 478.182170129545,
+        "C": 0.00015,
+        "Rd": 4781.821701295449,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_LPA_5",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 390.82085362198376,
+        "C": 0.00015,
+        "Rd": 3908.2085362198377,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_LPA_6",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 367.83172576605585,
+        "C": 0.00015,
+        "Rd": 3678.317257660559,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_LPA_7",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 766.8947485434155,
+        "C": 0.00015,
+        "Rd": 7668.947485434155,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_RPA_1",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 333.18573155225306,
+        "C": 0.00015,
+        "Rd": 3331.857315522531,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_RPA_2",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 234.29942556595904,
+        "C": 0.00015,
+        "Rd": 2342.99425565959,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_RPA_3",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 220.31764026507943,
+        "C": 0.00015,
+        "Rd": 2203.176402650794,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_RPA_4",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 421.2281642864976,
+        "C": 0.00015,
+        "Rd": 4212.281642864976,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_RPA_5",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 149.16930406878177,
+        "C": 0.00015,
+        "Rd": 1491.6930406878178,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_RPA_6",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 495.7154097527927,
+        "C": 0.00015,
+        "Rd": 4957.154097527927,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "FLOW_cap_SVC_L",
+      "bc_type": "FLOW",
+      "bc_values": {
+        "t": [
+          0.0,
+          0.0351010530333,
+          0.0702021060667,
+          0.1053031591,
+          0.140404212133,
+          0.175405262167,
+          0.2105063152,
+          0.245607368233,
+          0.280708421267,
+          0.3158094743,
+          0.350910527333,
+          0.386011580367,
+          0.4211126334,
+          0.456113683433,
+          0.491214736467,
+          0.5263157895,
+          0.561416842533,
+          0.596517895567,
+          0.6316189486,
+          0.666720001633,
+          0.701821054667,
+          0.7368221047,
+          0.771923157733,
+          0.807024210767,
+          0.8421252638,
+          0.877226316833,
+          0.912327369867,
+          0.9474284229,
+          0.982529475933,
+          1.01753052597,
+          1.052631579
+        ],
+        "Q": [
+          -9.6038090279,
+          -8.5796774937,
+          -4.645505832,
+          -6.5160773304,
+          -7.4573875976,
+          -9.0618564229,
+          -11.3836170438,
+          -11.4363910427,
+          -12.9520111162,
+          -13.7995073362,
+          -14.3220239546,
+          -13.9581057235,
+          -13.7071242618,
+          -12.2480480236,
+          -11.892732099,
+          -11.7103249597,
+          -12.3100434432,
+          -13.9825860545,
+          -14.3406031748,
+          -15.3881554412,
+          -15.6138003594,
+          -15.9618880243,
+          -16.4300319493,
+          -16.0299075967,
+          -15.9852400353,
+          -15.9033863096,
+          -15.2745588489,
+          -14.7627557533,
+          -13.5114241808,
+          -11.5421802371,
+          -9.6038090279
+        ]
+      }
+    },
+    {
+      "bc_name": "FLOW_cap_SVC_R",
+      "bc_type": "FLOW",
+      "bc_values": {
+        "t": [
+          0.0,
+          0.0351010530333,
+          0.0702021060667,
+          0.1053031591,
+          0.140404212133,
+          0.175405262167,
+          0.2105063152,
+          0.245607368233,
+          0.280708421267,
+          0.3158094743,
+          0.350910527333,
+          0.386011580367,
+          0.4211126334,
+          0.456113683433,
+          0.491214736467,
+          0.5263157895,
+          0.561416842533,
+          0.596517895567,
+          0.6316189486,
+          0.666720001633,
+          0.701821054667,
+          0.7368221047,
+          0.771923157733,
+          0.807024210767,
+          0.8421252638,
+          0.877226316833,
+          0.912327369867,
+          0.9474284229,
+          0.982529475933,
+          1.01753052597,
+          1.052631579
+        ],
+        "Q": [
+          -12.6023335592,
+          -10.2565190025,
+          -9.5058285103,
+          -10.2905622755,
+          -10.7537707558,
+          -12.3511913565,
+          -14.6132359248,
+          -16.7400494102,
+          -16.7681816781,
+          -16.6937368445,
+          -15.7045872595,
+          -14.8431753976,
+          -12.2352150899,
+          -11.6173072814,
+          -11.3410224415,
+          -11.1715479726,
+          -11.6865487547,
+          -12.1482738931,
+          -12.4062283029,
+          -14.6028268008,
+          -14.9249592216,
+          -15.3423858725,
+          -16.3589790998,
+          -16.2976108397,
+          -15.986397554,
+          -15.687568928,
+          -15.2838548076,
+          -14.2264754,
+          -13.7758173108,
+          -13.4238202213,
+          -12.6023335592
+        ]
+      }
+    },
+    {
+      "bc_name": "RCR_cap_main_PA",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 330.268515932784,
+        "C": 0.00015,
+        "Rd": 3302.6851593278398,
+        "Pd": 0.0
+      }
+    },
+    {
+      "bc_name": "RCR_cap_main_PA_2",
+      "bc_type": "RCR",
+      "bc_values": {
+        "Rp": 226.29431553653515,
+        "C": 0.00015,
+        "Rd": 2262.9431553653517,
+        "Pd": 0.0
+      }
+    }
+  ],
+  "junctions": [
+    {
+      "junction_name": "J0",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        0
+      ],
+      "outlet_vessels": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "junction_name": "J1",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        3
+      ],
+      "outlet_vessels": [
+        4,
+        15
+      ]
+    },
+    {
+      "junction_name": "J2",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        4
+      ],
+      "outlet_vessels": [
+        5,
+        26
+      ]
+    },
+    {
+      "junction_name": "J3",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        5
+      ],
+      "outlet_vessels": [
+        6,
+        13
+      ]
+    },
+    {
+      "junction_name": "J4",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        6
+      ],
+      "outlet_vessels": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        14
+      ]
+    },
+    {
+      "junction_name": "J5",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        11
+      ],
+      "outlet_vessels": [
+        12,
+        29
+      ]
+    },
+    {
+      "junction_name": "J6",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        15
+      ],
+      "outlet_vessels": [
+        16,
+        23,
+        27
+      ]
+    },
+    {
+      "junction_name": "J7",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        16
+      ],
+      "outlet_vessels": [
+        17,
+        20
+      ]
+    },
+    {
+      "junction_name": "J8",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        17
+      ],
+      "outlet_vessels": [
+        18,
+        19,
+        21
+      ]
+    },
+    {
+      "junction_name": "J9",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        21
+      ],
+      "outlet_vessels": [
+        22,
+        24
+      ]
+    },
+    {
+      "junction_name": "J10",
+      "junction_type": "NORMAL_JUNCTION",
+      "inlet_vessels": [
+        24
+      ],
+      "outlet_vessels": [
+        25,
+        28
+      ]
+    }
+  ],
+  "simulation_parameters": {
+    "model_name": "P5_vmtk",
+    "density": 1.06,
+    "viscosity": 0.04,
+    "number_of_cardiac_cycles": 12,
+    "number_of_time_pts_per_cardiac_cycle": 1000
+  },
+  "vessels": [
+    {
+      "vessel_id": 0,
+      "vessel_name": "branch0_seg0",
+      "vessel_length": 2.229723278045801,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 3.87491121233269,
+        "L": 1.9155098505772477,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "inlet": "FLOW_cap_Fontan"
+      }
+    },
+    {
+      "vessel_id": 1,
+      "vessel_name": "branch1_seg0",
+      "vessel_length": 1.9831310464000589,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 9.128606129499895,
+        "L": 2.772719707252678,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "FLOW_cap_HV_L"
+      }
+    },
+    {
+      "vessel_id": 2,
+      "vessel_name": "branch2_seg0",
+      "vessel_length": 1.8840690687691373,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 18.787559040625123,
+        "L": 3.8771411932974527,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "FLOW_cap_HV_R"
+      }
+    },
+    {
+      "vessel_id": 3,
+      "vessel_name": "branch3_seg0",
+      "vessel_length": 5.91714193975366,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 8.33862471573172,
+        "L": 4.577530385386702,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 4,
+      "vessel_name": "branch4_seg0",
+      "vessel_length": 1.9845209305644307,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 8.76320475886609,
+        "L": 2.7176113612021275,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 5,
+      "vessel_name": "branch5_seg0",
+      "vessel_length": 2.620394092341018,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 25.04290064761696,
+        "L": 5.279024152519065,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 6,
+      "vessel_name": "branch6_seg0",
+      "vessel_length": 1.1836073552998598,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 5.442486083676588,
+        "L": 1.653981010887736,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 7,
+      "vessel_name": "branch7_seg0",
+      "vessel_length": 2.135637306811539,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 166.14835223141142,
+        "L": 7.802137573728843,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_LPA_1"
+      }
+    },
+    {
+      "vessel_id": 8,
+      "vessel_name": "branch8_seg0",
+      "vessel_length": 1.6746116283862535,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 339.81670277947,
+        "L": 9.880552891502056,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_LPA_2"
+      }
+    },
+    {
+      "vessel_id": 9,
+      "vessel_name": "branch9_seg0",
+      "vessel_length": 1.3757355546419014,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 108.18688610275424,
+        "L": 5.053085262689782,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_LPA_3"
+      }
+    },
+    {
+      "vessel_id": 10,
+      "vessel_name": "branch10_seg0",
+      "vessel_length": 1.381341319102743,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 202.0437360583572,
+        "L": 6.91950507009222,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_LPA_4"
+      }
+    },
+    {
+      "vessel_id": 11,
+      "vessel_name": "branch11_seg0",
+      "vessel_length": 2.0039341973674776,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 30.37185547962629,
+        "L": 5.083998556118089,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 12,
+      "vessel_name": "branch12_seg0",
+      "vessel_length": 1.4113326452890427,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 302.1686212039481,
+        "L": 8.553447818934487,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_LPA_5"
+      }
+    },
+    {
+      "vessel_id": 13,
+      "vessel_name": "branch13_seg0",
+      "vessel_length": 1.2000777910437193,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 117.11555680473548,
+        "L": 4.910365596402787,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_LPA_6"
+      }
+    },
+    {
+      "vessel_id": 14,
+      "vessel_name": "branch14_seg0",
+      "vessel_length": 1.2460048312372363,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 229.98873335914766,
+        "L": 7.011565235125572,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_LPA_7"
+      }
+    },
+    {
+      "vessel_id": 15,
+      "vessel_name": "branch15_seg0",
+      "vessel_length": 1.6113289478014414,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 5.617879771195822,
+        "L": 1.9606783477878165,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 16,
+      "vessel_name": "branch16_seg0",
+      "vessel_length": 1.9821751953980478,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 6.538217075911946,
+        "L": 2.346003816153444,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 17,
+      "vessel_name": "branch17_seg0",
+      "vessel_length": 0.9398194561041127,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 3.545432250880675,
+        "L": 1.1895558555001502,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 18,
+      "vessel_name": "branch18_seg0",
+      "vessel_length": 1.4342233107771236,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 30.243826244730418,
+        "L": 6.7527547361650555,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_RPA_1"
+      }
+    },
+    {
+      "vessel_id": 19,
+      "vessel_name": "branch19_seg0",
+      "vessel_length": 1.2773765775734496,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 16.884705966951827,
+        "L": 4.761682629555723,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_RPA_2"
+      }
+    },
+    {
+      "vessel_id": 20,
+      "vessel_name": "branch20_seg0",
+      "vessel_length": 1.3811699578031604,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 20.63056014608623,
+        "L": 5.473098851182314,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_RPA_3"
+      }
+    },
+    {
+      "vessel_id": 21,
+      "vessel_name": "branch21_seg0",
+      "vessel_length": 1.4477557182283014,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 13.392905518112224,
+        "L": 2.8695452324772996,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 22,
+      "vessel_name": "branch22_seg0",
+      "vessel_length": 1.3938795512069209,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 32.477307351679784,
+        "L": 6.8985346761451565,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_RPA_4"
+      }
+    },
+    {
+      "vessel_id": 23,
+      "vessel_name": "branch23_seg0",
+      "vessel_length": 1.9495153767470819,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 12.128084448713862,
+        "L": 4.985556693797248,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_RPA_5"
+      }
+    },
+    {
+      "vessel_id": 24,
+      "vessel_name": "branch24_seg0",
+      "vessel_length": 2.76217975526457,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 111.49915579032566,
+        "L": 11.43641183836214,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {}
+    },
+    {
+      "vessel_id": 25,
+      "vessel_name": "branch25_seg0",
+      "vessel_length": 1.0340268386727123,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 124.52192253318526,
+        "L": 11.634374381882122,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_RPA_6"
+      }
+    },
+    {
+      "vessel_id": 26,
+      "vessel_name": "branch26_seg0",
+      "vessel_length": 2.0303066169165334,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 12.381593384262063,
+        "L": 3.2673609305395335,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "FLOW_cap_SVC_L"
+      }
+    },
+    {
+      "vessel_id": 27,
+      "vessel_name": "branch27_seg0",
+      "vessel_length": 1.7585692083885833,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 7.138398665061555,
+        "L": 2.308916139921201,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "FLOW_cap_SVC_R"
+      }
+    },
+    {
+      "vessel_id": 28,
+      "vessel_name": "branch28_seg0",
+      "vessel_length": 1.1535414783597226,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 60.482322377626026,
+        "L": 8.564165622704126,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_main_PA"
+      }
+    },
+    {
+      "vessel_id": 29,
+      "vessel_name": "branch29_seg0",
+      "vessel_length": 2.749447815105961,
+      "zero_d_element_type": "BloodVessel",
+      "zero_d_element_values": {
+        "R_poiseuille": 259.6708664901715,
+        "L": 11.067160017002161,
+        "C": 0.0,
+        "stenosis_coefficient": 0.0
+      },
+      "boundary_conditions": {
+        "outlet": "RCR_cap_main_PA_2"
+      }
+    }
+  ]
+}

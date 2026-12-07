@@ -1,0 +1,8 @@
+role,cap_label,cap_file,mean_signed_flow_ml_s,mean_outward_flow_ml_s,mean_absolute_flow_ml_s,mean_normal_velocity_cm_s,area_cm2
+outlet_left,LPA,/Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_5/truncated-mesh-complete/mesh-surfaces/cap_main_PA_copy_2.vtp,-18.200237138795213,0.0,18.200237138795213,-29.278948765862257,0.6216151161825779
+outlet_right,RPA,/Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_5/truncated-mesh-complete/mesh-surfaces/cap_main_PA_copy.vtp,-27.199244266299175,0.0,27.199244266299175,-21.64786366933739,1.2564401126021925
+inlet,Fontan,/Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_5/truncated-mesh-complete/mesh-surfaces/cap_Fontan.vtp,23.77478528117201,23.77478528117201,23.77478528117201,14.8685604118675,1.598997120272378
+inlet,SVC_L,/Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_5/truncated-mesh-complete/mesh-surfaces/cap_SVC_L.vtp,12.677025355805078,12.677025355805078,12.677025355805078,13.1109813694855,0.9669013324440826
+inlet,SVC_R,/Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_5/truncated-mesh-complete/mesh-surfaces/cap_SVC_R.vtp,13.654667058895203,13.654667058895203,13.654667058895203,16.75177692322882,0.8151175317981333
+inlet,HV_L,/Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_5/truncated-mesh-complete/mesh-surfaces/cap_HV_L.vtp,2.4177962730152505,2.4178100279161328,2.417823782817015,1.8388441506668438,1.3148456720154642
+inlet,HV_R,/Users/junhyuk/Research/Main_Project/Hepatic_Tracking/Patient_5/truncated-mesh-complete/mesh-surfaces/cap_HV_R.vtp,0.988310605311048,1.0511316420123824,1.1139526787137173,1.4563617283210009,0.6786161611445561

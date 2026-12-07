@@ -1,0 +1,53 @@
+{
+  "case_name": "P5",
+  "mesh": {
+    "directory": "mesh",
+    "volume_file": "mesh-complete.mesh.vtu",
+    "surface_directory": "mesh-surfaces",
+    "cap_info_file": "cap_info.txt",
+    "wall_surfaces": [
+      "walls_combined_connected_region_0.vtp",
+      "walls_combined_connected_region_1.vtp",
+      "walls_combined_connected_region_2.vtp",
+      "walls_combined_connected_region_3.vtp",
+      "walls_combined_connected_region_4.vtp",
+      "walls_combined_connected_region_5.vtp",
+      "walls_combined_connected_region_6.vtp",
+      "walls_combined_connected_region_7.vtp",
+      "walls_combined_connected_region_8.vtp",
+      "walls_combined_connected_region_9.vtp",
+      "walls_combined_connected_region_10.vtp",
+      "walls_combined_connected_region_11.vtp",
+      "walls_combined_connected_region_12.vtp",
+      "walls_combined_connected_region_13.vtp"
+    ]
+  },
+  "inlets": [
+    {"name": "cap_Fontan", "flow_file": "cap_Fontan_physical.flow"},
+    {"name": "cap_HV_L", "flow_file": "cap_HV_L_physical.flow"},
+    {"name": "cap_HV_R", "flow_file": "cap_HV_R_physical.flow"},
+    {"name": "cap_SVC_L", "flow_file": "cap_SVC_L_physical.flow"},
+    {"name": "cap_SVC_R", "flow_file": "cap_SVC_R_physical.flow"}
+  ],
+  "outlets": {
+    "lpa": ["cap_LPA_1", "cap_LPA_2", "cap_LPA_3", "cap_LPA_4", "cap_LPA_5", "cap_LPA_6", "cap_LPA_7", "cap_main_PA_2"],
+    "rpa": ["cap_RPA_1", "cap_RPA_2", "cap_RPA_3", "cap_RPA_4", "cap_RPA_5", "cap_RPA_6", "cap_main_PA"]
+  },
+  "targets": {
+    "mean_fontan_pressure_mmhg": 10.0,
+    "lpa_fraction_percent": 44.83
+  },
+  "metrics": {"fontan_pressure_face": "cap_Fontan"},
+  "simulation": {
+    "cardiac_period_s": 1.052631579,
+    "time_step_s": 0.001052631579,
+    "steps_per_cycle": 1000,
+    "number_of_cycles": 12,
+    "vtk_interval": 50
+  },
+  "outlet_boundary_type": "rcr",
+  "rcr": {
+    "capacitance_s": 0.00015,
+    "proximal_resistance_fraction": 0.09090909090909091
+  }
+}
